@@ -8,3 +8,7 @@
 
 - opencv
 - boost
+
+## 動作環境
+
+- windows
